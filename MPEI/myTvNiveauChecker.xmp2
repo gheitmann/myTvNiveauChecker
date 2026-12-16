@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PackageClass>
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>my TvNiveauChecker plugin, language, skin and media</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\myTvNiveauChecker.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{901af6d2-ba2f-4182-9cd6-ae9a183fac04}-myTvNiveauChecker.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\process\myTvNiveauChecker.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\language\myTvNiveauChecker\de.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{75498545-8c9f-4411-a3b4-c1f675945d97}-de.xml</ZipFileName>
+              <DestinationFilename>%Language%\myTvNiveauChecker\de.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\Titan\Media\icon_myTvNiveauChecker.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1eb84db9-7508-4ce7-a5b9-da77d14fbdb0}-icon_myTvNiveauChecker.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\icon_myTvNiveauChecker.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\Titan\Media\myTvNiveauChecker.Fullscrenn.BG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e92db995-80db-449d-87b1-e2d1df2a4cef}-myTvNiveauChecker.Fullscrenn.BG.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\myTvNiveauChecker.Fullscrenn.BG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\DefaultWide\Media\icon_myTvNiveauChecker.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ff7c81b4-f148-4354-8e0f-db9a3cd73a68}-icon_myTvNiveauChecker.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\icon_myTvNiveauChecker.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\DefaultWide\Media\myTvNiveauChecker.Fullscrenn.BG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6ffb9f2a-24a4-4bae-83af-5428b471b27e}-myTvNiveauChecker.Fullscrenn.BG.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\myTvNiveauChecker.Fullscrenn.BG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\Default\Media\icon_myTvNiveauChecker.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{29096b31-58ea-4530-a163-1ae8d3d26c4e}-icon_myTvNiveauChecker.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\icon_myTvNiveauChecker.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\Default\Media\myTvNiveauChecker.Fullscrenn.BG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f81d9848-594f-4db4-b683-92f9603baf6a}-myTvNiveauChecker.Fullscrenn.BG.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\myTvNiveauChecker.Fullscrenn.BG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\Titan\mytvFullScreen.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9c196f36-e8ad-4437-8351-2765f06e7212}-mytvFullScreen.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\mytvFullScreen.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Debug\MediaPortal\Skin\Titan\mytvhomeServer.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5b58e7cc-4a07-44e9-afd0-fdc0f96ef0dd}-mytvhomeServer.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\mytvhomeServer.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\ConfigIcons\Config.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cb55fcf3-cd90-4907-98a2-c5e1c260e3df}-Config.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\Config.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="950f0bd4-b21d-4cfb-b5ee-8d12d0129679" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.
+
+Best Regards
+ajs</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>..\bin\Debug\MediaPortal\Skin\Titan\Media\icon_myTvNiveauChecker.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="ea79a142-a7c9-4530-b7a8-d3eac63eef42" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Installing the [Name] extension...</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>..\bin\Debug\MediaPortal\Skin\Titan\Media\icon_myTvNiveauChecker.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="e4d0d8f2-ad3d-4036-a846-cb0122f99fd8" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>..\bin\Debug\MediaPortal\Skin\Titan\Media\icon_myTvNiveauChecker.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message />
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Skin</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Skin version 1.4.0.0 to 1.4.0.0.</Message>
+        <Name>Skin</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Installer</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>9</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>99</Minor>
+          <Build>999</Build>
+          <Revision>999</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Installer version 1.9.0.0 to 1.99.999.999</Message>
+        <Name>Installer</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items />
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>my TvNiveauChecker</Name>
+    <Id>ddcb067a-3cc4-48c5-b0e3-a4730acfb8a7</Id>
+    <Author>Scrounger</Author>
+    <HomePage>https://github.com/gheitmann/myTvNiveauChecker</HomePage>
+    <ForumPage />
+    <UpdateUrl />
+    <Version>
+      <Major>0</Major>
+      <Minor>8</Minor>
+      <Build>4</Build>
+      <Revision>5</Revision>
+    </Version>
+    <ExtensionDescription>my TvNiveauChecker is a process plugin that blocks configured TV programs.</ExtensionDescription>
+    <VersionDescription>MediaPortal 1.39 port (x86 and x64).</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation />
+    <ReleaseDate>2026-12-16T01:16:41</ReleaseDate>
+    <Tags>tv, parental control</Tags>
+    <PlatformCompatibility>AnyCPU</PlatformCompatibility>
+    <Location>C:\OpenCode\SPlugins\src\gc-mytvniveauchecker\mytvniveauchecker\MPEI\myTvNiveauChecker.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value>..\bin\Debug\MediaPortal\Skin\Titan\Media\icon_myTvNiveauChecker.png</Value>
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value>%Plugins%\process\SpectrumAnalyzer.dll</Value>
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>YES</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <ProjectSettings>
+    <FolderGroups>
+      </FolderGroups>
+    <ProjectFilename>myTvNiveauChecker.xmp2</ProjectFilename>
+    <UpdatePath1 />
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>
