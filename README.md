@@ -27,4 +27,9 @@ msbuild myTvNiveauChecker.vbproj /t:Rebuild /p:Configuration=Release /p:Platform
 * process plugin starts in the x64 and x86 MediaPortal 1.39 test clients
 * package passes release preflight and portable client start smoke test (x64 + x86)
 
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.
+
 Origin and licence: see `NOTICE.md`.

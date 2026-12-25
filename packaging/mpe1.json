@@ -1,0 +1,27 @@
+{
+  "name": "my TvNiveauChecker",
+  "id": "ddcb067a-3cc4-48c5-b0e3-a4730acfb8a7",
+  "version": [
+    0,
+    8,
+    4,
+    6
+  ],
+  "author": "Scrounger",
+  "homepage": "https://github.com/gheitmann/myTvNiveauChecker",
+  "forum_page": "",
+  "description": "my TvNiveauChecker is a process plugin that blocks configured TV programs.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/myTvNiveauChecker.dll",
+      "dest": "%Plugins%\\process\\myTvNiveauChecker.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/de.xml",
+      "dest": "%Language%\\myTvNiveauChecker\\de.xml",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}
