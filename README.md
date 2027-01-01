@@ -1,5 +1,13 @@
 # myTvNiveauChecker
 
+## Original project
+
+- Original repository: https://code.google.com/archive/p/mytvniveauchecker/
+- Original author(s): Scrounger
+- Licence: No licence file was found in the original repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 my TvNiveauChecker plugin for MediaPortal 1.39 (x86 and x64).
 
 Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly is
